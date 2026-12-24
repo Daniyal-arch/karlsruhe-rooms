@@ -159,8 +159,8 @@ erDiagram
         timestamptz sent_at
         text reply_body
         text ai_analysis
-        string ai_recommendation "proceed | decline | needs_more_info"
-        string status "sent | replied | proceeded | declined"
+        string ai_recommendation "proceed, decline or needs_more_info"
+        string status "sent, replied, proceeded or declined"
     }
     user_gmail_tokens {
         uuid id PK
